@@ -1,0 +1,11 @@
+kv_server
+kv_server_release
+epoll_echo
+test_unique_fd
+test_protocol
+test_lru_cache
+*.o
+*.d
+__pycache__/
+*.pyc
+.vscode/
